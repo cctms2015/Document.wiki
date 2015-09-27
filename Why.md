@@ -1,0 +1,1 @@
+This folder includes Requirements Specification, System Design, DB Design and Testing cases document what related the project CCTMS development.
